@@ -1,0 +1,13 @@
+build/
+CMakeFiles/
+Testing/
+CMakeCache.txt
+compile_commands.json
+Makefile
+*.exe
+*.obj
+*.o
+*.pdb
+*.ilk
+*.log
+
